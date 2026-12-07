@@ -4,6 +4,18 @@ Plataforma web Full-Stack construida con **TypeScript**, **React 19**, **Express
 
 ---
 
+## 🏗️ Arquitectura del Sistema
+
+```mermaid
+flowchart LR
+    UI["Frontend (React 19 + TypeScript + Tailwind 4 + PWA)"] --> DOCX["Importador .docx (Mammoth) & Grabador de Voz"]
+    UI --> API["Servidor Express (server.ts)"]
+    API --> GEMINI["Google Gemini API (@google/genai)"]
+    UI --> FB["Firebase (Auth + Firestore)"]
+```
+
+---
+
 ## 🚀 Características Principales
 
 - **Cronómetro Inteligente con Alertas:** Control preciso de cuenta regresiva y alertas visuales/sonoras diseñadas para ensayos de oratoria.
